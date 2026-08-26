@@ -35,7 +35,7 @@ An end-to-end, production-grade Data Science & Machine Learning platform featuri
 ```text
 ├── assets/                  # Architecture diagrams & visual assets
 │   └── architecture_diagram.png
-├── data/                    # Dataset directory (emi_dataset.csv: 404,800 financial profiles)
+├── data/                    # Local dataset directory (data/*.csv excluded from Git tracking for data privacy)
 ├── models/                  # Preprocessor, label encoder, production model binaries & metrics
 │   └── artifacts/           # Logged confusion matrices, residual plots, and feature importances
 ├── notebooks/               # Jupyter notebook for exploratory data analysis & pipeline testing
@@ -55,7 +55,7 @@ An end-to-end, production-grade Data Science & Machine Learning platform featuri
 
 ---
 
-## Getting Started
+## Getting Started (Local Setup)
 
 ### Prerequisites
 
@@ -84,22 +84,25 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-4. **Run data preprocessing pipeline:**
+4. **Add Dataset (Local Only):**
+Place your local dataset CSV inside the local `data/` folder named `emi_dataset.csv` (*Note: `data/*.csv` is ignored by Git for data privacy and compliance*).
+
+5. **Run data preprocessing pipeline:**
 ```bash
 python src/preprocessing.py
 ```
 
-5. **Train ML models & register with MLflow:**
+6. **Train ML models & register with MLflow:**
 ```bash
 python src/train_models.py
 ```
 
-6. **Launch Streamlit Web Application:**
+7. **Launch Streamlit Application Locally:**
 ```bash
 streamlit run app.py
 ```
 
-* Streamlit Web Interface: `http://localhost:8501`
+* Streamlit Local Interface: `http://localhost:8501`
 
 ---
 
