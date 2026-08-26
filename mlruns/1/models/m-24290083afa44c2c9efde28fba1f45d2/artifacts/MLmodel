@@ -1,0 +1,23 @@
+artifact_path: file:///D:/General/CareerFolder/Labmentix/EMI_Prediction_AI/mlruns/1/models/m-24290083afa44c2c9efde28fba1f45d2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-24290083afa44c2c9efde28fba1f45d2
+model_size_bytes: 10306
+model_uuid: m-24290083afa44c2c9efde28fba1f45d2
+prompts: null
+run_id: 3903809c27f94a41a0120856e588a813
+utc_time_created: '2026-08-25 08:37:50.906188'

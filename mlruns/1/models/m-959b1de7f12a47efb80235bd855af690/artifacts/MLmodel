@@ -1,0 +1,22 @@
+artifact_path: file:///D:/General/CareerFolder/Labmentix/EMI_Prediction_AI/mlruns/1/models/m-959b1de7f12a47efb80235bd855af690/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.15.1
+model_id: m-959b1de7f12a47efb80235bd855af690
+model_size_bytes: 1423717
+model_uuid: m-959b1de7f12a47efb80235bd855af690
+prompts: null
+run_id: 95a6899a550c46cd8469beb43a043493
+utc_time_created: '2026-08-25 08:39:33.476717'
